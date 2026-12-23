@@ -1,4 +1,4 @@
-![VitalAI Banner](vitalai-banner.png)
+![VitalAI Banner](vitalai-banner.png.jpeg)
 VitalAI – AI-Powered Healthcare Platform
 
 VitalAI (MediScan AI) is an AI-powered healthcare solution designed to help users assess health concerns, understand symptoms, and access AI-assisted healthcare guidance.
