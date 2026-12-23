@@ -1,0 +1,6 @@
+{
+  "name": "MediScan AI",
+  "description": "Explainable AI-Powered Health Screening and Symptom Assessment System. Analyze symptoms, identify risk factors, explore AI predictions, and monitor health over time.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
