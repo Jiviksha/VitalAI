@@ -28,7 +28,7 @@ https://vitalai-557915398560.asia-southeast1.run.app
 
  Project Screenshots
 
-Screenshots will be added here.
+The following screenshots showcase the user interface and functionalities of the VitalAI healthcare platform.
 
  Important Notes
 
